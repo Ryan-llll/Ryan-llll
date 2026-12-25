@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 294" width="100%" role="img" aria-label="Tech Stack">
+  <rect x="0.5" y="0.5" width="899" height="293" rx="6" fill="#0d1117" stroke="#262626" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="34" rx="6" fill="#11161d"/>
+  <rect x="0.5" y="20" width="899" height="14.5" fill="#11161d"/>
+  <line x1="1" y1="34.5" x2="899" y2="34.5" stroke="#262626" stroke-width="1"/>
+  <circle cx="18" cy="17" r="4" fill="#ef4444"/>
+  <circle cx="32" cy="17" r="4" fill="#3f3f46"/>
+  <circle cx="46" cy="17" r="4" fill="#262626"/>
+  <text x="58" y="21" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600"><tspan fill="#ef4444">$</tspan><tspan fill="#f4f4f5"> stack</tspan><tspan fill="#71717a">   ls ~/stack | wc -l</tspan></text>
+  <text x="882" y="21" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a"><tspan fill="#ef4444" font-weight="700">12</tspan> tools</text>
+  <g>
+    <rect x="24" y="54" width="202" height="66" rx="5" fill="#11161d" stroke="#262626" stroke-width="1"/>
+    <rect x="36" y="67" width="40" height="40" rx="5" fill="#0d1117" stroke="#262626" stroke-width="1"/>
+    <g transform="translate(44, 75)">
+      <rect x="3" y="3" width="18" height="18" rx="2.5" fill="none" stroke="#ef4444" stroke-width="1.6"/><text x="12" y="16" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#f4f4f5">JS</text>
+    </g>
+    <text x="88" y="84" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#f4f4f5">JavaScript</text>
+    <text x="88" y="101" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">Language</text>
+  </g>  <g>
+    <rect x="240" y="54" width="202" height="66" rx="5" fill="#11161d" stroke="#262626" stroke-width="1"/>
+    <rect x="252" y="67" width="40" height="40" rx="5" fill="#0d1117" stroke="#262626" stroke-width="1"/>
+    <g transform="translate(260, 75)">
+      <path d="M12 3c-3 0-3 1.5-3 3v2h5v1H7c-2 0-3.5 1.5-3.5 3.5S5 16 7 16h1.5v-2c0-1.5 1-2.5 2.5-2.5h4c1.2 0 2-0.8 2-2V6c0-1.5-1.2-3-5-3z" fill="none" stroke="#ef4444" stroke-width="1.5"/><circle cx="10" cy="5.8" r="0.8" fill="#f4f4f5"/><path d="M12 21c3 0 3-1.5 3-3v-2h-5v-1h7c2 0 3.5-1.5 3.5-3.5S19 8 17 8h-1.5v2c0 1.5-1 2.5-2.5 2.5H9c-1.2 0-2 .8-2 2V18c0 1.5 1.2 3 5 3z" fill="none" stroke="#a1a1aa" stroke-width="1.5"/>
+    </g>
+    <text x="304" y="84" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#f4f4f5">Python</text>
+    <text x="304" y="101" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">Language</text>
+  </g>  <g>
+    <rect x="456" y="54" width="202" height="66" rx="5" fill="#11161d" stroke="#262626" stroke-width="1"/>
+    <rect x="468" y="67" width="40" height="40" rx="5" fill="#0d1117" stroke="#262626" stroke-width="1"/>
+    <g transform="translate(476, 75)">
+      <polygon points="12,2.5 20.5,7.2 20.5,16.8 12,21.5 3.5,16.8 3.5,7.2" fill="none" stroke="#ef4444" stroke-width="1.6"/><text x="12" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8" font-weight="700" fill="#f4f4f5">JS</text>
+    </g>
+    <text x="520" y="84" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#f4f4f5">Node.js</text>
+    <text x="520" y="101" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">Runtime</text>
+  </g>  <g>
+    <rect x="672" y="54" width="202" height="66" rx="5" fill="#11161d" stroke="#262626" stroke-width="1"/>
+    <rect x="684" y="67" width="40" height="40" rx="5" fill="#0d1117" stroke="#262626" stroke-width="1"/>
+    <g transform="translate(692, 75)">
+      <text x="12" y="16" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#f4f4f5">e<tspan fill="#ef4444">x</tspan></text>
+    </g>
+    <text x="736" y="84" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#f4f4f5">Express</text>
+    <text x="736" y="101" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">Backend</text>
+  </g>  <g>
+    <rect x="24" y="134" width="202" height="66" rx="5" fill="#11161d" stroke="#262626" stroke-width="1"/>
+    <rect x="36" y="147" width="40" height="40" rx="5" fill="#0d1117" stroke="#262626" stroke-width="1"/>
+    <g transform="translate(44, 155)">
+      <circle cx="12" cy="12" r="2" fill="#ef4444"/><ellipse cx="12" cy="12" rx="9" ry="3.5" fill="none" stroke="#f4f4f5" stroke-width="1.3"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(60 12 12)" fill="none" stroke="#a1a1aa" stroke-width="1.3"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(120 12 12)" fill="none" stroke="#a1a1aa" stroke-width="1.3"/>
+    </g>
+    <text x="88" y="164" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#f4f4f5">React</text>
+    <text x="88" y="181" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">Frontend</text>
+  </g>  <g>
+    <rect x="240" y="134" width="202" height="66" rx="5" fill="#11161d" stroke="#262626" stroke-width="1"/>
+    <rect x="252" y="147" width="40" height="40" rx="5" fill="#0d1117" stroke="#262626" stroke-width="1"/>
+    <g transform="translate(260, 155)">
+      <ellipse cx="12" cy="6.5" rx="7" ry="2.8" fill="none" stroke="#ef4444" stroke-width="1.5"/><path d="M5 6.5v11c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-11" fill="none" stroke="#f4f4f5" stroke-width="1.5"/><path d="M5 12c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8" fill="none" stroke="#a1a1aa" stroke-width="1.3"/>
+    </g>
+    <text x="304" y="164" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#f4f4f5">PostgreSQL</text>
+    <text x="304" y="181" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">Database</text>
+  </g>  <g>
+    <rect x="456" y="134" width="202" height="66" rx="5" fill="#11161d" stroke="#262626" stroke-width="1"/>
+    <rect x="468" y="147" width="40" height="40" rx="5" fill="#0d1117" stroke="#262626" stroke-width="1"/>
+    <g transform="translate(476, 155)">
+      <path d="M6.5 10.5c1-2.5 2.7-3.5 5-3.5 3 0 3.4 2.2 4.8 2.6 1 .3 1.9-.1 2.7-1.1-.9 2.5-2.6 3.5-5 3.5-3 0-3.4-2.2-4.8-2.6-1-.3-1.9.1-2.7 1.1zM3.5 16.5c1-2.5 2.7-3.5 5-3.5 3 0 3.4 2.2 4.8 2.6 1 .3 1.9-.1 2.7-1.1-.9 2.5-2.6 3.5-5 3.5-3 0-3.4-2.2-4.8-2.6-1-.3-1.9.1-2.7 1.1z" fill="none" stroke="#ef4444" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+    <text x="520" y="164" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#f4f4f5">Tailwind CSS</text>
+    <text x="520" y="181" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">Styling</text>
+  </g>  <g>
+    <rect x="672" y="134" width="202" height="66" rx="5" fill="#11161d" stroke="#262626" stroke-width="1"/>
+    <rect x="684" y="147" width="40" height="40" rx="5" fill="#0d1117" stroke="#262626" stroke-width="1"/>
+    <g transform="translate(692, 155)">
+      <rect x="3.5" y="3.5" width="17" height="17" rx="3" fill="none" stroke="#262626" stroke-width="1.4"/><line x1="15.5" y1="7" x2="7" y2="15.5" stroke="#f4f4f5" stroke-width="1.8" stroke-linecap="round"/><line x1="17" y1="12" x2="12" y2="17" stroke="#ef4444" stroke-width="1.8" stroke-linecap="round"/>
+    </g>
+    <text x="736" y="164" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#f4f4f5">Shadcn UI</text>
+    <text x="736" y="181" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">Components</text>
+  </g>  <g>
+    <rect x="24" y="214" width="202" height="66" rx="5" fill="#11161d" stroke="#262626" stroke-width="1"/>
+    <rect x="36" y="227" width="40" height="40" rx="5" fill="#0d1117" stroke="#262626" stroke-width="1"/>
+    <g transform="translate(44, 235)">
+      <circle cx="7.5" cy="6.5" r="2.2" fill="none" stroke="#f4f4f5" stroke-width="1.5"/><circle cx="7.5" cy="17.5" r="2.2" fill="none" stroke="#f4f4f5" stroke-width="1.5"/><circle cx="16.5" cy="9.5" r="2.2" fill="none" stroke="#ef4444" stroke-width="1.5"/><path d="M7.5 8.7v6.6M7.5 11.5c0-2 9-0.5 9-2" fill="none" stroke="#ef4444" stroke-width="1.5"/>
+    </g>
+    <text x="88" y="244" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#f4f4f5">Git</text>
+    <text x="88" y="261" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">VCS</text>
+  </g>  <g>
+    <rect x="240" y="214" width="202" height="66" rx="5" fill="#11161d" stroke="#262626" stroke-width="1"/>
+    <rect x="252" y="227" width="40" height="40" rx="5" fill="#0d1117" stroke="#262626" stroke-width="1"/>
+    <g transform="translate(260, 235)">
+      <polygon points="12,3 20,17.5 11.5,20.5 4.5,16" fill="none" stroke="#f4f4f5" stroke-width="1.5" stroke-linejoin="round"/><line x1="12" y1="3" x2="11.5" y2="20.5" stroke="#ef4444" stroke-width="1.5"/>
+    </g>
+    <text x="304" y="244" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#f4f4f5">Prisma</text>
+    <text x="304" y="261" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">ORM</text>
+  </g>  <g>
+    <rect x="456" y="214" width="202" height="66" rx="5" fill="#11161d" stroke="#262626" stroke-width="1"/>
+    <rect x="468" y="227" width="40" height="40" rx="5" fill="#0d1117" stroke="#262626" stroke-width="1"/>
+    <g transform="translate(476, 235)">
+      <polygon points="13.5,2.5 5.5,13.5 11.5,13.5 10,21.5 18.5,10 12.5,10" fill="none" stroke="#ef4444" stroke-width="1.6" stroke-linejoin="round"/>
+    </g>
+    <text x="520" y="244" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#f4f4f5">Vite</text>
+    <text x="520" y="261" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">Bundler</text>
+  </g>  <g>
+    <rect x="672" y="214" width="202" height="66" rx="5" fill="#11161d" stroke="#262626" stroke-width="1"/>
+    <rect x="684" y="227" width="40" height="40" rx="5" fill="#0d1117" stroke="#262626" stroke-width="1"/>
+    <g transform="translate(692, 235)">
+      <rect x="3" y="3" width="18" height="18" rx="2.5" fill="none" stroke="#ef4444" stroke-width="1.6"/><text x="12" y="16" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#f4f4f5">TS</text>
+    </g>
+    <text x="736" y="244" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" fill="#f4f4f5">TypeScript</text>
+    <text x="736" y="261" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">Language</text>
+  </g>
+</svg>
