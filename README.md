@@ -27,7 +27,7 @@
     <img src="assets/project-rhythm.svg?v=5" alt="Rhythm — PERN Habit Tracker" width="49%" />
   </a>
   <a href="https://github.com/Ryan-llll/Aperta">
-    <img src="assets/project-aperta.svg?v=5" alt="Aperta — Hackathon Study App" width="49%" />
+    <img src="assets/project-aperta-v2.svg?v=5" alt="Aperta — Hackathon Study App" width="49%" />
   </a>
   <br />
   <a href="https://gym-planner-taupe.vercel.app">

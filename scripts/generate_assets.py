@@ -362,8 +362,8 @@ def generate_projects() -> None:
             "file": "project-aperta.svg",
             "name": "Aperta",
             "badge": "HACKATHON",
-            "line1": "Hackathon study app built for fast",
-            "line2": "collaborative learning and review.",
+            "line1": "Hackathon study app designed for",
+            "line2": "ADHD and dyslexic learners.",
             "tags": ["TypeScript", "React", "Tailwind", "AI"],
         },
         {
