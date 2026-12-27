@@ -182,17 +182,15 @@ def generate_header() -> None:
                 if bit == "1":
                     rx = cur_x + c_idx * step
                     ry = wy0 + r_idx * step
-                    # Subtle dark-red shadow + crisp crimson block
-                    word_rects.append(
-                        f'<rect x="{rx + 2}" y="{ry + 2}" width="{cell}" height="{cell}" rx="1.5" fill="{RED_DIM}" fill-opacity="0.55"/>'
-                    )
                     fill = RED_SOFT if r_idx == 0 else (RED if r_idx < 5 else RED_DARK)
-                    word_rects.append(
-                        f'<rect x="{rx}" y="{ry}" width="{cell}" height="{cell}" rx="1.5" fill="{fill}"/>'
-                    )
+                    for dr in (3.25, 9.75):
+                        for dc in (3.25, 9.75):
+                            word_rects.append(
+                                f'<circle cx="{rx + dc:.2f}" cy="{ry + dr:.2f}" r="2.25" fill="{fill}" fill-opacity="0.96"/>'
+                            )
         cur_x += 5 * step + 16
 
-    tags = ["PERN STACK", "AI SYSTEMS", "BUG BOUNTY"]
+    tags = ["PERN STACK", "AI SYSTEMS", "TYPESCRIPT"]
     tag_svg = []
     tx = 250
     for t in tags:
@@ -243,9 +241,7 @@ def generate_about() -> None:
     milestones = [
         ("2026", "a8f3c1d", "Shipped Rhythm (PERN habit tracker), Aperta (hackathon study app), Gym Planner", True),
         ("2026", "7b2e904", "Student Librarian at Al Akhawayn University Library", False),
-        ("2025", "4d91a52", "Built Point Noir (real-time community incident map) & started CS @ AUI", False),
-        ("2024", "2c60f18", "Built BrockOnline (campus student marketplace)", False),
-        ("2022", "0e14b9a", "Freelance Web Dev & Bug Bounty Security Researcher (Upwork)", False),
+        ("2025", "4d91a52", "Started CS @ AUI (Al Akhawayn University)", False),
     ]
 
     gx = 42
@@ -284,7 +280,7 @@ def generate_about() -> None:
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="100%" role="img" aria-label="About Git Log Timeline">
   <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="6" fill="{BG}" stroke="{BORDER}" stroke-width="1"/>
-{terminal_chrome(w, "$ about   git log --graph", f'5 commits · <tspan fill="{RED}">HEAD -&gt; main</tspan>')}
+{terminal_chrome(w, "$ about   git log --graph", f'3 commits · <tspan fill="{RED}">HEAD -&gt; main</tspan>')}
   <g>
     {"".join(rows)}
   </g>
@@ -298,9 +294,9 @@ def generate_stack() -> None:
 
     # 12 crisp icon definitions inside a 24x24 viewBox translated to tile icon slot
     items = [
-        ("JavaScript", "Language", f'<rect x="3" y="3" width="18" height="18" rx="2.5" fill="none" stroke="{RED}" stroke-width="1.6"/><text x="12" y="16" text-anchor="middle" font-family="{FONT}" font-size="9.5" font-weight="700" fill="{WHITE}">JS</text>'),
+        ("TypeScript", "Language", f'<rect x="3" y="3" width="18" height="18" rx="2.5" fill="none" stroke="{RED}" stroke-width="1.6"/><text x="12" y="16" text-anchor="middle" font-family="{FONT}" font-size="9.5" font-weight="700" fill="{WHITE}">TS</text>'),
         ("Python", "Language", f'<path d="M12 3c-3 0-3 1.5-3 3v2h5v1H7c-2 0-3.5 1.5-3.5 3.5S5 16 7 16h1.5v-2c0-1.5 1-2.5 2.5-2.5h4c1.2 0 2-0.8 2-2V6c0-1.5-1.2-3-5-3z" fill="none" stroke="{RED}" stroke-width="1.5"/><circle cx="10" cy="5.8" r="0.8" fill="{WHITE}"/><path d="M12 21c3 0 3-1.5 3-3v-2h-5v-1h7c2 0 3.5-1.5 3.5-3.5S19 8 17 8h-1.5v2c0 1.5-1 2.5-2.5 2.5H9c-1.2 0-2 .8-2 2V18c0 1.5 1.2 3 5 3z" fill="none" stroke="{GREY}" stroke-width="1.5"/>'),
-        ("Node.js", "Runtime", f'<polygon points="12,2.5 20.5,7.2 20.5,16.8 12,21.5 3.5,16.8 3.5,7.2" fill="none" stroke="{RED}" stroke-width="1.6"/><text x="12" y="15" text-anchor="middle" font-family="{FONT}" font-size="8" font-weight="700" fill="{WHITE}">JS</text>'),
+        ("Node.js", "Runtime", f'<polygon points="12,2.5 20.5,7.2 20.5,16.8 12,21.5 3.5,16.8 3.5,7.2" fill="none" stroke="{RED}" stroke-width="1.6"/><text x="12" y="15" text-anchor="middle" font-family="{FONT}" font-size="8" font-weight="700" fill="{WHITE}">TS</text>'),
         ("Express", "Backend", f'<text x="12" y="16" text-anchor="middle" font-family="{FONT}" font-size="11" font-weight="700" fill="{WHITE}">e<tspan fill="{RED}">x</tspan></text>'),
         ("React", "Frontend", f'<circle cx="12" cy="12" r="2" fill="{RED}"/><ellipse cx="12" cy="12" rx="9" ry="3.5" fill="none" stroke="{WHITE}" stroke-width="1.3"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(60 12 12)" fill="none" stroke="{GREY}" stroke-width="1.3"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(120 12 12)" fill="none" stroke="{GREY}" stroke-width="1.3"/>'),
         ("PostgreSQL", "Database", f'<ellipse cx="12" cy="6.5" rx="7" ry="2.8" fill="none" stroke="{RED}" stroke-width="1.5"/><path d="M5 6.5v11c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-11" fill="none" stroke="{WHITE}" stroke-width="1.5"/><path d="M5 12c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8" fill="none" stroke="{GREY}" stroke-width="1.3"/>'),
@@ -378,20 +374,12 @@ def generate_projects() -> None:
             "tags": ["TypeScript", "React", "Vite", "Vercel"],
         },
         {
-            "file": "project-point-noir.svg",
-            "name": "Point Noir",
-            "badge": "REAL-TIME",
-            "line1": "Real-time community incident map for",
-            "line2": "live local safety &amp; event reporting.",
-            "tags": ["JavaScript", "Maps", "Node.js", "PostgreSQL"],
-        },
-        {
-            "file": "project-brockonline.svg",
-            "name": "BrockOnline",
-            "badge": "MARKETPLACE",
-            "line1": "Campus student marketplace for buying,",
-            "line2": "selling, and trading student gear.",
-            "tags": ["JavaScript", "React", "Express", "SQL"],
+            "file": "project-pern-to-do.svg",
+            "name": "PERN-to-do",
+            "badge": "PERN",
+            "line1": "Full-stack to-do app built with the PERN",
+            "line2": "stack and clean REST CRUD workflows.",
+            "tags": ["TypeScript", "React", "Express", "PostgreSQL"],
         },
     ]
 
