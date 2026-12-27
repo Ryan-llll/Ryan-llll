@@ -4,7 +4,7 @@
 
 <br />
 
-<img src="assets/about-v2.svg?v=5" alt="About — git log --graph" width="100%" />
+<img src="assets/about-v3.svg?v=5" alt="About — git log --graph" width="100%" />
 
 <br />
 
