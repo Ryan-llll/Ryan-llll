@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/header.svg?v=5" alt="Rayan Amlal — Terminal Header" width="100%" />
+<img src="assets/header-v2.svg?v=5" alt="Rayan Amlal — Terminal Header" width="100%" />
 
 <br />
 
-<img src="assets/about.svg?v=5" alt="About — git log --graph" width="100%" />
+<img src="assets/about-v2.svg?v=5" alt="About — git log --graph" width="100%" />
 
 <br />
 
