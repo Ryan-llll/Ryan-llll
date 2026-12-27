@@ -20,7 +20,7 @@
 
 <br />
 
-<img src="assets/projects-header.svg?v=5" alt="Pinned Projects" width="100%" />
+<img src="assets/projects-header-v2.svg?v=5" alt="Pinned Projects" width="100%" />
 
 <p align="center">
   <a href="https://github.com/Ryan-llll/Rhythm">
