@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 38" width="100%" role="img" aria-label="git push origin main">
   <rect x="0.5" y="0.5" width="899" height="37" rx="6" fill="#0d1117" stroke="#262626" stroke-width="1"/>
   <text x="20" y="23" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
-    <tspan fill="#ef4444" font-weight="700">$</tspan>
+    <tspan fill="#3b82f6" font-weight="700">$</tspan>
     <tspan fill="#a1a1aa"> git push origin main</tspan>
   </text>
-  <rect x="192" y="13" width="8" height="14" rx="1" fill="#ef4444"/>
+  <rect x="192" y="13" width="8" height="14" rx="1" fill="#3b82f6"/>
   <text x="880" y="23" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717a">Ryan-llll/Ryan-llll</text>
 </svg>
