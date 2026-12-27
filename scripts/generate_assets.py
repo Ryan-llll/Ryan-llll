@@ -182,12 +182,13 @@ def generate_header() -> None:
                 if bit == "1":
                     rx = cur_x + c_idx * step
                     ry = wy0 + r_idx * step
+                    word_rects.append(
+                        f'<rect x="{rx + 2}" y="{ry + 2}" width="{cell}" height="{cell}" rx="1.5" fill="{RED_DIM}" fill-opacity="0.55"/>'
+                    )
                     fill = RED_SOFT if r_idx == 0 else (RED if r_idx < 5 else RED_DARK)
-                    for dr in (3.25, 9.75):
-                        for dc in (3.25, 9.75):
-                            word_rects.append(
-                                f'<circle cx="{rx + dc:.2f}" cy="{ry + dr:.2f}" r="2.25" fill="{fill}" fill-opacity="0.96"/>'
-                            )
+                    word_rects.append(
+                        f'<rect x="{rx}" y="{ry}" width="{cell}" height="{cell}" rx="1.5" fill="{fill}"/>'
+                    )
         cur_x += 5 * step + 16
 
     tags = ["PERN STACK", "AI SYSTEMS", "TYPESCRIPT"]
@@ -237,7 +238,7 @@ def generate_header() -> None:
 
 
 def generate_about() -> None:
-    w, h = 900, 310
+    w, h = 214, 310
     milestones = [
         ("2026", "a8f3c1d", "Shipped Rhythm (PERN habit tracker), Aperta (hackathon study app), Gym Planner", True),
         ("2026", "7b2e904", "Student Librarian at Al Akhawayn University Library", False),
