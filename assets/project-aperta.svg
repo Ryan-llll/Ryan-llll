@@ -8,8 +8,8 @@
   <text x="40" y="34" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15.5" font-weight="700" fill="#f4f4f5">Aperta</text>
 
   <!-- Badge -->
-  <rect x="341" y="19" width="81" height="21" rx="4" fill="#3b82f6" fill-opacity="0.12" stroke="#1e3a8a" stroke-width="1"/>
-  <text x="381.5" y="33" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#60a5fa">HACKATHON</text>
+  <rect x="362" y="19" width="60" height="21" rx="4" fill="#3b82f6" fill-opacity="0.12" stroke="#1e3a8a" stroke-width="1"/>
+  <text x="392.0" y="33" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" fill="#60a5fa">LIVE ↗</text>
 
   <!-- Description -->
   <text x="20" y="68" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#a1a1aa">Hackathon study app designed for</text>

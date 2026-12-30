@@ -12,11 +12,11 @@
 
 <br />
 
-<img src="assets/stats.svg?v=5" alt="GitHub Stats &amp; Top Languages" width="100%" />
+<img src="assets/stats-v2.svg" alt="GitHub Stats &amp; Top Languages" width="100%" />
 
 <br />
 
-<img src="assets/contributions.svg?v=5" alt="Contribution Heatmap" width="100%" />
+<img src="assets/contributions-v2.svg" alt="Contribution Heatmap" width="100%" />
 
 <br />
 
@@ -26,8 +26,8 @@
   <a href="https://github.com/Ryan-llll/Rhythm">
     <img src="assets/project-rhythm.svg?v=5" alt="Rhythm — PERN Habit Tracker" width="49%" />
   </a>
-  <a href="https://github.com/Ryan-llll/Aperta">
-    <img src="assets/project-aperta-v2.svg?v=5" alt="Aperta — Hackathon Study App" width="49%" />
+  <a href="https://aperta-nine.vercel.app">
+    <img src="assets/project-aperta-v3.svg" alt="Aperta — Hackathon Study App" width="49%" />
   </a>
   <br />
   <a href="https://gym-planner-taupe.vercel.app">
